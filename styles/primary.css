@@ -1,1 +1,40 @@
 @import "reset.css";
+
+
+.crimson-pro {
+  font-family: "Crimson Pro", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body { background: #FAF6F0; color: #613425; font-family: "Crimson Pro", serif; font-size: 1.15rem; padding: 3rem; text-align: center; }
+
+header {
+	margin-bottom: 3rem;
+}
+
+main {
+	background: #FEFDFA;
+	border-radius: 4px;
+	box-shadow: 1px 1px 1px #FFF inset, 0 0 0 1px rgba(97, 52, 37, .05), 0 2px 4px 1px rgba(97, 52, 37, .05), 0 4px 8px 1px rgba(97, 52, 37, .05), 0 16px 32px 1px rgba(97, 52, 37, .05);
+	padding: 3rem;
+	margin: 0 auto;
+}
+
+footer {
+	margin: 3rem 0;
+}
+
+h1, h2 { font-family: "Almendra", serif; }
+h2 { margin: 2rem 0; }
+
+ul {
+	list-style: none;
+	padding: 0;
+}
+
+a { color: #366CD9; text-decoration: none; font-weight: 500; }
+a:hover { color: #D93F21; text-decoration: underline; }
+
+small { font-style: italic; }
