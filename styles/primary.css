@@ -23,7 +23,7 @@ main {
 }
 
 footer { margin: 2rem 1.62rem; }
-small { font-style: italic; font-size: .9rem; display: inline-block; margin: .62rem 0; opacity: .62; }
+small { font-style: italic; font-size: .9rem; display: block; margin: .62rem 0; opacity: .62; }
 
 h1, h2 { font-family: "Almendra", serif; }
 h2 { margin: 2rem 0; }
